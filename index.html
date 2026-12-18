@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ののいち冬の町コン</title>
-<meta name="claude:search" content="20〜39歳限定の町コン（街コン）の告知ランディングページ。冬の夜の街と乾杯のイラストを大きく置き、開催概要・1対1自己紹介やグループゲームなどのプログラム・参加規約・よくある質問を載せ、ページ下部の申込フォームから参加条件への同意と確認画面を経て申し込める。深い夜色にアクアとコーラルのアクセント。">
+<meta name="claude:search" content="20〜39歳限定の町コン（街コン）の告知ランディングページ。冬の夜の街と乾杯のイラストを大きく置き、開催概要・参加費・1対1自己紹介やグループゲームなどのプログラム・参加規約・よくある質問を載せ、申込はGoogleフォームへのボタンから行う。深い夜色にアクアとコーラルのアクセント。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
@@ -133,6 +133,13 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
 .formbox{color-scheme:light}.formbox a{color:#c2365a}
 #rules summary::before{content:"●";color:var(--aqua);font-size:12px;line-height:28px}
 .field.bad .checks{outline:1.5px solid #d12a4b}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.price div{background:#f2f7f8;border-radius:14px;padding:16px;text-align:center}
+.price span{display:block;font-size:14px;color:#5b7279}
+.price b{font-family:"M PLUS Rounded 1c";font-size:clamp(30px,6vw,40px);color:#0c2630}
+.price small{font-size:16px;margin-left:2px}
+.cl{padding-left:1.2em;margin:0 0 24px}.cl li{margin-bottom:6px}
+.btn.big{min-height:60px;font-size:18px;padding:0 32px;text-align:center}
 </style>
 </head>
 <body>
@@ -161,7 +168,7 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
         <div><dt>会場</dt><dd>野々市市交遊舎 <small>石川県野々市市</small></dd></div>
       </dl>
       <div class="ctas">
-        <a class="btn" href="#apply">参加を申し込む</a>
+        <a class="btn" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">参加を申し込む</a>
         <a class="btn ghost" href="#about">開催概要を見る</a>
       </div>
     </div>
@@ -245,7 +252,7 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
       <div class="fact"><div class="k">開催日</div><div class="v">1/16<em>（土）</em></div><p>17:30〜20:00</p></div>
       <div class="fact"><div class="k">対象年齢</div><div class="v">20〜<em>39</em>歳</div><p>受付で身分証による年齢確認</p></div>
       <div class="fact"><div class="k">募集人数</div><div class="v">男女各<em>70</em>名</div><p>程度・定員に達し次第締切</p></div>
-      <div class="fact"><div class="k">飲食</div><div class="v"><em>飲み放題</em></div><p>アルコール付き＋キッチンカー</p></div>
+      <div class="fact"><div class="k">参加費</div><div class="v">6,000<em>円</em></div><p>男性・女性は4,000円（飲み放題付き）</p></div>
     </div>
     <table class="info">
       <tr><th>イベント名</th><td>ののいち冬の町コン</td></tr>
@@ -253,7 +260,7 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
       <tr><th>会場</th><td>野々市市交遊舎（石川県野々市市）<br><a href="https://www.city.nonoichi.lg.jp/soshiki/31/202.html" target="_blank" rel="noopener">会場の所在地・アクセス（野々市市公式サイト）</a></td></tr>
       <tr><th>参加資格</th><td>20歳〜39歳の方（2027年1月16日時点）<br>既婚の方、現在交際相手がいる方はご参加いただけません</td></tr>
       <tr><th>募集人数</th><td>男女各70名程度（できる限り男女同数で受付）<br>定員に達し次第締切・事前予約制</td></tr>
-      <tr><th>参加費</th><td id="feeCell">決定次第このページでお知らせします</td></tr>
+      <tr><th>参加費</th><td>男性 6,000円 ／ 女性 4,000円</td></tr>
       <tr><th>飲食</th><td>アルコール付き飲み放題<br>キッチンカーが出店します</td></tr>
       <tr><th>司会</th><td>フリーアナウンサー 福島彩乃</td></tr>
       <tr><th>持ち物</th><td>年齢確認ができる身分証（運転免許証・マイナンバーカードなど）</td></tr>
@@ -329,54 +336,20 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
 <section id="apply">
   <div class="wrap">
     <div class="formbox">
-      <div id="stepInput">
-        <div class="sh" style="margin-bottom:24px"><span>参加申込フォーム</span><h2>参加を申し込む</h2></div>
-        <form id="f" novalidate>
-          <div class="row2">
-            <div class="field" data-f="name"><label for="name">お名前<span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" placeholder="野々市 花子"><div class="err">お名前を入力してください</div></div>
-            <div class="field" data-f="kana"><label for="kana">フリガナ<span class="req">必須</span></label><input type="text" id="kana" name="kana" placeholder="ノノイチ ハナコ"><div class="err">フリガナをカタカナで入力してください</div></div>
-          </div>
-          <div class="field" data-f="gender"><span class="lbl">性別<span class="req">必須</span></span>
-            <div class="choices"><label><input type="radio" name="gender" value="男性">男性</label><label><input type="radio" name="gender" value="女性">女性</label></div>
-            <div class="err">性別を選択してください</div></div>
-          <div class="field" data-f="birth"><label for="birth">生年月日<span class="req">必須</span></label><input type="date" id="birth" name="birth" min="1980-01-01" max="2010-12-31">
-            <div class="hint" id="ageHint">2027年1月16日時点で20〜39歳の方が対象です</div><div class="err">参加対象の年齢（20〜39歳）ではありません</div></div>
-          <div class="row2">
-            <div class="field" data-f="tel"><label for="tel">電話番号<span class="req">必須</span></label><input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="090-1234-5678"><div class="err">正しい電話番号を入力してください</div></div>
-            <div class="field" data-f="email"><label for="email">メールアドレス<span class="req">必須</span></label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="example@mail.com"><div class="err">正しいメールアドレスを入力してください</div></div>
-          </div>
-          <div class="field" data-f="withFriend"><span class="lbl">友だちと一緒に参加しますか<span class="req">必須</span></span>
-            <div class="choices"><label><input type="radio" name="withFriend" value="いいえ" checked>いいえ</label><label><input type="radio" name="withFriend" value="はい">はい</label></div></div>
-          <div class="field" data-f="friend" id="friendWrap" hidden><label for="friend">一緒に参加する友だちのお名前<span class="req">必須</span></label><input type="text" id="friend" name="friend" placeholder="白山 さくら"><div class="hint">友だちの方も、このフォームからご本人で申し込みをお願いします</div><div class="err">友だちのお名前を入力してください</div></div>
-          <div class="field" data-f="source"><label for="source">このイベントを知ったきっかけ<span class="opt">任意</span></label>
-            <select id="source" name="source"><option value="">選択してください</option><option>Instagram</option><option>TikTok</option><option>友人・知人の紹介</option><option>その他</option></select></div>
-          <div class="field" data-f="msg"><label for="msg">主催者への連絡事項<span class="opt">任意</span></label><textarea id="msg" name="msg"></textarea></div>
-          <div class="field" data-f="checks"><span class="lbl">参加条件の確認・同意<span class="req">必須</span></span>
-            <div class="checks">
-              <label class="agree"><input type="checkbox" name="c_single">既婚者ではありません</label>
-              <label class="agree"><input type="checkbox" name="c_partner">現在、交際相手はいません</label>
-              <label class="agree"><input type="checkbox" name="c_terms"><span><a href="#rules">参加規約</a>（禁止事項・飲酒・撮影のルール）に同意します</span></label>
-              <label class="agree"><input type="checkbox" name="c_cancel"><span><a href="#rules">キャンセル規定</a>に同意します</span></label>
-              <label class="agree"><input type="checkbox" name="c_privacy">ご入力の個人情報が、イベントの運営と参加者へのご連絡のためにのみ利用されることに同意します</label>
-              <label class="agree"><input type="checkbox" name="c_photo">記録用に運営が写真・動画を撮影する場合があること（顔が分かる写真は本人の許可なく公開しない）を確認しました</label>
-            </div>
-            <div class="err">すべての項目の確認・同意が必要です</div></div>
-          <div class="actions"><button class="btn" type="submit">入力内容を確認する</button></div>
-        </form>
+      <div class="sh" style="margin-bottom:20px"><span>参加申込</span><h2>参加を申し込む</h2></div>
+      <div class="price">
+        <div><span>男性</span><b>6,000<small>円</small></b></div>
+        <div><span>女性</span><b>4,000<small>円</small></b></div>
       </div>
-
-      <div id="stepConfirm" class="confirm" hidden>
-        <div class="sh" style="margin-bottom:24px"><span>確認</span><h2>入力内容のご確認</h2></div>
-        <dl id="confirmList"></dl>
-        <div class="actions"><button class="btn ghost" type="button" id="back">修正する</button><button class="btn" type="button" id="send">この内容で申し込む</button></div>
-        <p class="status" id="status" hidden></p>
-      </div>
-
-      <div id="stepDone" class="done" hidden>
-        <h3>お申込みありがとうございます</h3>
-        <p>申し込みを受け付けました。<br>ご登録のメールアドレスへ、予約確認のご連絡をお送りします。<br>当日は身分証をお忘れなくお持ちください。</p>
-        <p id="demoNote" class="hint" hidden>（プレビュー表示のため、この申込は送信されていません）</p>
-      </div>
+      <p>お申し込みはGoogleフォームから受け付けています。お名前・生年月日・連絡先のほか、参加条件と規約への同意をご入力ください。</p>
+      <ul class="cl">
+        <li>20〜39歳の方で、既婚でなく、現在交際相手がいない方が対象です</li>
+        <li>友だちと参加する場合も、お申し込みはお一人ずつお願いします</li>
+        <li>お申し込みの前に<a href="#rules">参加規約・キャンセル規定</a>をご確認ください</li>
+        <li>当日は年齢確認のため身分証をお持ちください</li>
+      </ul>
+      <div class="actions"><a class="btn big" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">Googleフォームで申し込む</a></div>
+      <p class="hint" style="text-align:center">別のタブでGoogleフォームが開きます</p>
     </div>
   </div>
 </section>
@@ -384,123 +357,19 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
 <footer>
   <div class="wrap">
     <p>ののいち冬の町コン ／ 2027年1月16日（土）野々市市交遊舎</p>
-    <p>主催：<span id="orgName">○○実行委員会</span></p>
   </div>
 </footer>
 
-<div class="fixcta" id="fixcta"><a class="btn" href="#apply">参加を申し込む</a></div>
+<div class="fixcta" id="fixcta"><a class="btn" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">参加を申し込む</a></div>
 
 <script>
 {
-  // ===== 設定 =====
-  const CONFIG = {
-    // 申込データの送信先（Google Apps Script のウェブアプリURLなど）。空のままならプレビュー動作になります。
-    endpoint: "",
-    // 参加費（例: "男性 5,000円 ／ 女性 2,000円"）。空なら「決定次第お知らせ」と表示。
-    fee: "",
-    // 主催者名
-    organizer: "",
-  };
-  const EVENT_DATE = new Date(2027, 0, 16);
-
-  if (CONFIG.fee) document.getElementById('feeCell').textContent = CONFIG.fee;
-  if (CONFIG.organizer) document.getElementById('orgName').textContent = CONFIG.organizer;
-
-  const f = document.getElementById('f');
-  const $ = id => document.getElementById(id);
-  const friendWrap = $('friendWrap');
-  f.addEventListener('change', e => {
-    if (e.target.name === 'withFriend') friendWrap.hidden = e.target.value !== 'はい';
-    if (e.target.id === 'birth' && e.target.value) $('ageHint').textContent = `開催日時点で ${ageAt(e.target.value)}歳（対象は20〜39歳）`;
-  });
-
-  const ageAt = s => {
-    const [y, m, d] = s.split('-').map(Number);
-    let a = EVENT_DATE.getFullYear() - y;
-    if (EVENT_DATE.getMonth() + 1 < m || (EVENT_DATE.getMonth() + 1 === m && EVENT_DATE.getDate() < d)) a--;
-    return a;
-  };
-
-  const read = () => {
-    const fd = new FormData(f);
-    const o = {};
-    for (const [k, v] of fd.entries()) o[k] = typeof v === 'string' ? v.trim() : v;
-    return o;
-  };
-
-  const CHECKS = ['c_single','c_partner','c_terms','c_cancel','c_privacy','c_photo'];
-  const rules = {
-    name: v => v.name,
-    kana: v => /^[ァ-ヶー\s　]+$/.test(v.kana || ''),
-    gender: v => v.gender,
-    birth: v => v.birth && ageAt(v.birth) >= 20 && ageAt(v.birth) <= 39,
-    tel: v => /^[0-9\-]{10,13}$/.test(normTel(v.tel || '')),
-    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email || ''),
-    friend: v => v.withFriend !== 'はい' || v.friend,
-    checks: v => CHECKS.every(k => v[k]),
-  };
-  const normTel = t => t.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 65248)).replace(/[ー－‐]/g, '-');
-
-  const labels = [['name','お名前'],['kana','フリガナ'],['gender','性別'],['birth','生年月日'],['tel','電話番号'],['email','メールアドレス'],['withFriend','友だちと参加'],['friend','友だちのお名前'],['source','知ったきっかけ'],['msg','連絡事項']];
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  let data = null;
-
-  const show = id => {
-    for (const s of ['stepInput','stepConfirm','stepDone']) $(s).hidden = s !== id;
-    $('apply').scrollIntoView({block:'start'});
-  };
-
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    const v = read();
-    let first = null;
-    for (const [k, fn] of Object.entries(rules)) {
-      const el = f.querySelector(`[data-f="${k}"]`);
-      const ok = !!fn(v);
-      el.classList.toggle('bad', !ok);
-      if (!ok && !first) first = el;
-    }
-    if (first) { first.scrollIntoView({block:'center'}); return; }
-    if (v.withFriend !== 'はい') delete v.friend;
-    v.tel = normTel(v.tel);
-    for (const k of CHECKS) v[k] = '同意';
-    v.birth_age = ageAt(v.birth);
-    data = v;
-    $('confirmList').innerHTML = labels.filter(([k]) => v[k]).map(([k, l]) =>
-      `<dt>${l}</dt><dd>${esc(k === 'birth' ? v.birth.replace(/-/g,'/') + `（当日 ${v.birth_age}歳）` : v[k])}</dd>`).join('');
-    $('status').hidden = true;
-    show('stepConfirm');
-  });
-
-  $('back').addEventListener('click', () => show('stepInput'));
-
-  $('send').addEventListener('click', async () => {
-    const btn = $('send');
-    btn.disabled = true; btn.textContent = '送信中…';
-    try {
-      const payload = { ...data, submitted_at: new Date().toLocaleString('ja-JP') };
-      if (CONFIG.endpoint) {
-        await fetch(CONFIG.endpoint, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload) });
-      } else {
-        $('demoNote').hidden = false;
-      }
-      f.reset(); friendWrap.hidden = true;
-      show('stepDone');
-    } catch (err) {
-      $('status').textContent = '送信できませんでした。通信環境をご確認のうえ、もう一度お試しください。';
-      $('status').hidden = false;
-    } finally {
-      btn.disabled = false; btn.textContent = 'この内容で申し込む';
-    }
-  });
-
-  // スマホ用の追従ボタン（フォーム表示中は隠す）
-  const fix = $('fixcta');
+  const fix = document.getElementById('fixcta');
   const io = new IntersectionObserver(es => {
     for (const en of es) { if (en.target.id === 'top') fix.dataset.hero = en.isIntersecting ? 1 : 0; else fix.dataset.form = en.isIntersecting ? 1 : 0; }
     fix.classList.toggle('on', fix.dataset.hero === '0' && fix.dataset.form !== '1');
   });
-  io.observe($('top')); io.observe($('apply'));
+  io.observe(document.getElementById('top')); io.observe(document.getElementById('apply'));
 }
 </script>
 </body>
