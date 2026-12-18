@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ののいち冬の町コン</title>
+<meta name="claude:search" content="20〜39歳限定の町コン（街コン）の告知ランディングページ。冬の夜の街と乾杯のイラストを大きく置き、開催概要・1対1自己紹介やグループゲームなどのプログラム・参加規約・よくある質問を載せ、ページ下部の申込フォームから参加条件への同意と確認画面を経て申し込める。深い夜色にアクアとコーラルのアクセント。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c2630;--deep:#081b22;--ink:#f2f7f8;--sub:#a9c4ca;--aqua:#5fe0d4;--coral:#ff6f8e;--card:#123543;--line:#24505f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+h1,h2,h3{font-family:"M PLUS Rounded 1c",sans-serif;line-height:1.2;margin:0}
+a{color:var(--aqua)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:10;background:rgba(8,27,34,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-family:"M PLUS Rounded 1c";font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo b{color:var(--aqua)}
+.navlinks{display:flex;gap:18px;align-items:center}
+.navlinks a{color:var(--sub);text-decoration:none;font-size:14px}
+@media(max-width:720px){.navlinks a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--coral);color:#fff!important;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(255,111,142,.35)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.btn.sm{min-height:40px;padding:0 18px;font-size:14px}
+.btn.ghost{background:transparent;border:2px solid var(--sub);box-shadow:none}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--deep) 0%,#0f3442 70%,var(--bg) 100%);position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-top:48px;padding-bottom:56px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:28px}.hero svg{order:-1}}
+.tag{display:inline-block;background:rgba(95,224,212,.14);color:var(--aqua);border:1px solid rgba(95,224,212,.4);padding:4px 14px;border-radius:999px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;margin:16px 0 14px;letter-spacing:.02em}
+.hero p.lead{color:var(--sub);font-size:17px;margin:0 0 24px}
+.when{display:grid;gap:10px;margin:0 0 28px}
+.when div{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.when dt{font-size:13px;color:var(--sub);width:3.5em;flex:none}
+.when dd{margin:0;font-size:20px;font-weight:700}
+.when dd small{font-size:14px;color:var(--sub);font-weight:400}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto;display:block}
+@keyframes tw{50%{opacity:.25}}
+.star{animation:tw 3s ease-in-out infinite}
+@keyframes fall{to{transform:translateY(420px)}}
+.snow circle{animation:fall linear infinite}
+
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--deep)}
+.sh{display:flex;flex-direction:column;gap:6px;margin-bottom:32px}
+.sh span{color:var(--aqua);font-family:"M PLUS Rounded 1c";font-weight:800;font-size:14px}
+.sh h2{font-size:clamp(28px,4vw,40px)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact{background:var(--card);border-radius:18px;padding:22px}
+.fact .k{color:var(--sub);font-size:13px}
+.fact .v{font-family:"M PLUS Rounded 1c";font-weight:800;font-size:clamp(24px,3.2vw,34px);line-height:1.2;margin:6px 0 4px}
+.fact .v em{font-style:normal;color:var(--coral)}
+.fact p{margin:0;font-size:14px;color:var(--sub)}
+
+.info{width:100%;border-collapse:collapse;margin-top:32px}
+.info th,.info td{text-align:left;padding:16px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.info th{width:9em;color:var(--sub);font-weight:400;font-size:14px}
+@media(max-width:600px){.info th,.info td{display:block;width:auto;padding:4px 0}.info th{padding-top:14px}.info td{padding-bottom:14px}}
+
+.flow{display:grid;gap:0;max-width:760px}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:0 0 26px;position:relative}
+.step:not(:last-child)::before{content:"";position:absolute;left:35px;top:44px;bottom:0;width:2px;background:var(--line)}
+.step time{display:flex;align-items:center;justify-content:center;width:72px;height:44px;border-radius:12px;background:var(--card);color:var(--aqua);font-weight:700;font-size:15px}
+.step h3{font-size:19px;margin:8px 0 4px}
+.step p{margin:0;color:var(--sub);font-size:15px}
+.note{font-size:13px;color:var(--sub);margin-top:8px}
+
+.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.points{grid-template-columns:minmax(0,1fr)}}
+.pt{border-top:3px solid var(--aqua);padding-top:16px}
+.pt h3{font-size:20px;margin-bottom:6px}
+.pt p{margin:0;color:var(--sub)}
+
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;padding:16px 0;font-weight:700;list-style:none;display:flex;gap:12px;min-height:44px}
+summary::before{content:"Q";color:var(--coral);font-family:"M PLUS Rounded 1c";font-weight:800}
+summary::-webkit-details-marker{display:none}
+details p{margin:0 0 18px 26px;color:var(--sub)}
+
+/* form */
+#apply{background:linear-gradient(180deg,var(--bg),#12404f)}
+.formbox{background:#fff;color:#14262c;border-radius:24px;padding:clamp(20px,4vw,44px);max-width:760px;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.formbox h2{color:#0c2630}
+.field{margin-bottom:22px}
+.field>label,.field>.lbl{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+.req{display:inline-block;background:var(--coral);color:#fff;font-size:11px;padding:1px 8px;border-radius:4px;margin-left:8px;vertical-align:2px}
+.opt{display:inline-block;background:#dbe5e8;color:#3d555c;font-size:11px;padding:1px 8px;border-radius:4px;margin-left:8px;vertical-align:2px}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:12px 14px;min-height:48px;border:1.5px solid #b9cbd0;border-radius:10px;background:#f7fafb;color:#14262c}
+textarea{min-height:96px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
+.choices{display:flex;gap:10px;flex-wrap:wrap}
+.choices label{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:1.5px solid #b9cbd0;border-radius:10px;cursor:pointer;background:#f7fafb;font-weight:400}
+.choices input{width:18px;height:18px;accent-color:var(--coral)}
+.choices label:has(input:checked){border-color:var(--coral);background:#fff0f3}
+.hint{font-size:13px;color:#5b7279;margin-top:6px}
+.err{color:#d12a4b;font-size:13px;margin-top:6px;display:none}
+.field.bad .err{display:block}
+.field.bad input,.field.bad select{border-color:#d12a4b}
+.agree{display:flex;gap:10px;align-items:flex-start;font-weight:400!important}
+.agree input{width:20px;height:20px;margin-top:3px;accent-color:var(--coral);flex:none}
+.confirm dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px 16px;margin:0 0 24px}
+.confirm dt{color:#5b7279;font-size:14px}
+.confirm dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+@media(max-width:560px){.confirm dl{grid-template-columns:minmax(0,1fr)}.confirm dd{margin-bottom:8px}}
+.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.formbox .btn.ghost{color:#14262c!important;border-color:#b9cbd0}
+.done{text-align:center;padding:20px 0}
+.done h3{font-size:26px;color:#0c2630;margin-bottom:12px}
+.status{font-size:14px;color:#d12a4b;text-align:center;margin-top:12px}
+[hidden]{display:none!important}
+
+footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;text-align:center}
+.fixcta{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,27,34,.95);display:none;z-index:9;border-top:1px solid var(--line)}
+.fixcta .btn{width:100%}
+@media(max-width:720px){.fixcta.on{display:block}footer{padding-bottom:96px}}
+.step time.dot{width:72px;height:44px;background:none;position:relative}
+.step time.dot::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--coral)}
+.rb{padding:0 0 18px 26px;color:var(--sub)}.rb ul{margin:0;padding-left:1.2em}.rb li{margin-bottom:6px}.rb p{margin:8px 0 0}
+.checks{display:grid;gap:12px;background:#f2f7f8;border-radius:12px;padding:16px}
+.formbox{color-scheme:light}.formbox a{color:#c2365a}
+#rules summary::before{content:"●";color:var(--aqua);font-size:12px;line-height:28px}
+.field.bad .checks{outline:1.5px solid #d12a4b}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">ののいち<b>冬の町コン</b></a>
+    <nav class="navlinks">
+      <a href="#about">開催概要</a>
+      <a href="#flow">当日の流れ</a>
+      <a href="#rules">参加規約</a>
+      <a href="#faq">よくある質問</a>
+      <a class="btn sm" href="#apply">申し込む</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag">20〜39歳限定 ／ 男女各70名程度</span>
+      <h1>冬の夜、<br>野々市で出会う。</h1>
+      <p class="lead">地元・野々市で開催する、20代・30代のための大人カジュアルな町コン。<br>1対1の自己紹介、グループゲーム、飲み放題とキッチンカー。初対面でも自然に話せる3時間です。</p>
+      <dl class="when">
+        <div><dt>日時</dt><dd>2027年1月16日（土）17:30〜20:00 <small>受付 17:00〜</small></dd></div>
+        <div><dt>会場</dt><dd>野々市市交遊舎 <small>石川県野々市市</small></dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn" href="#apply">参加を申し込む</a>
+        <a class="btn ghost" href="#about">開催概要を見る</a>
+      </div>
+    </div>
+
+    <svg viewBox="0 0 560 440" role="img" aria-label="雪の降る冬の夜の街並みと、灯りのともる会場で乾杯するグラス">
+      <defs>
+        <radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
+        <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#bff3ee" stop-opacity=".6"/></linearGradient>
+        <linearGradient id="drink" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffb3c3"/><stop offset="1" stop-color="#ff6f8e"/></linearGradient>
+        <linearGradient id="drink2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a6fff6"/><stop offset="1" stop-color="#2fc4b6"/></linearGradient>
+        <clipPath id="frame"><rect x="0" y="0" width="560" height="440" rx="28"/></clipPath>
+      </defs>
+      <g clip-path="url(#frame)">
+        <rect width="560" height="440" fill="#0a2029"/>
+        <circle cx="440" cy="86" r="90" fill="url(#moon)" opacity=".35"/>
+        <circle cx="440" cy="86" r="30" fill="#fff6d8"/>
+        <g fill="#fff">
+          <circle class="star" cx="60" cy="50" r="1.6"/><circle class="star" cx="150" cy="90" r="1.2" style="animation-delay:1s"/>
+          <circle class="star" cx="250" cy="40" r="1.8" style="animation-delay:2s"/><circle class="star" cx="330" cy="110" r="1.2"/>
+          <circle class="star" cx="520" cy="170" r="1.4" style="animation-delay:1.5s"/><circle class="star" cx="100" cy="150" r="1"/>
+        </g>
+        <!-- far skyline -->
+        <path d="M0 260 h40 v-40 h30 v-30 h36 v50 h28 v-70 h40 v90 h24 v-50 h44 v60 h30 v-90 h18 v-16 h14 v16 h18 v110 h34 v-60 h40 v40 h30 v-80 h46 v100 h30 v-40 h58 V440 H0Z" fill="#133a48"/>
+        <g fill="#ffd98a" opacity=".75">
+          <rect x="82" y="205" width="6" height="8"/><rect x="94" y="205" width="6" height="8"/><rect x="146" y="180" width="6" height="8"/><rect x="158" y="196" width="6" height="8"/>
+          <rect x="272" y="172" width="6" height="8"/><rect x="284" y="188" width="6" height="8"/><rect x="272" y="204" width="6" height="8"/>
+          <rect x="418" y="196" width="6" height="8"/><rect x="430" y="212" width="6" height="8"/><rect x="430" y="180" width="6" height="8"/>
+        </g>
+        <!-- venue building with warm windows -->
+        <g>
+          <rect x="120" y="250" width="320" height="140" rx="6" fill="#1b4b5b"/>
+          <path d="M108 254 L280 206 L452 254Z" fill="#1f5666"/>
+          <g fill="#ffcf7a">
+            <rect x="146" y="278" width="44" height="54" rx="4"/><rect x="210" y="278" width="44" height="54" rx="4"/>
+            <rect x="306" y="278" width="44" height="54" rx="4"/><rect x="370" y="278" width="44" height="54" rx="4"/>
+          </g>
+          <g fill="#7a4a2a" opacity=".55">
+            <circle cx="160" cy="320" r="7"/><circle cx="176" cy="318" r="7"/><circle cx="230" cy="320" r="7"/>
+            <circle cx="320" cy="318" r="7"/><circle cx="338" cy="320" r="7"/><circle cx="392" cy="320" r="7"/>
+          </g>
+          <rect x="262" y="300" width="36" height="90" rx="4" fill="#ffcf7a"/>
+        </g>
+        <!-- string lights -->
+        <path d="M20 236 Q140 280 280 226 Q420 280 540 236" fill="none" stroke="#2a5a69" stroke-width="2"/>
+        <g>
+          <circle cx="60" cy="249" r="5" fill="#ff6f8e"/><circle cx="110" cy="258" r="5" fill="#5fe0d4"/><circle cx="160" cy="258" r="5" fill="#ffd98a"/>
+          <circle cx="210" cy="250" r="5" fill="#ff6f8e"/><circle cx="250" cy="236" r="5" fill="#5fe0d4"/><circle cx="310" cy="236" r="5" fill="#ffd98a"/>
+          <circle cx="350" cy="250" r="5" fill="#ff6f8e"/><circle cx="400" cy="258" r="5" fill="#5fe0d4"/><circle cx="450" cy="258" r="5" fill="#ffd98a"/><circle cx="500" cy="249" r="5" fill="#ff6f8e"/>
+        </g>
+        <!-- snowy ground -->
+        <path d="M0 388 Q140 370 280 384 T560 380 V440 H0Z" fill="#e8f6f8"/>
+        <!-- glasses toasting -->
+        <g transform="translate(190 300) rotate(-12)">
+          <path d="M0 0 h56 l-8 74 h-40Z" fill="url(#glass)"/>
+          <path d="M4 22 h48 l-5 48 h-38Z" fill="url(#drink)"/>
+          <rect x="8" y="74" width="40" height="34" rx="3" fill="url(#glass)" opacity=".9"/>
+        </g>
+        <g transform="translate(300 290) rotate(12)">
+          <path d="M0 0 h56 l-8 74 h-40Z" fill="url(#glass)"/>
+          <path d="M4 22 h48 l-5 48 h-38Z" fill="url(#drink2)"/>
+          <rect x="8" y="74" width="40" height="34" rx="3" fill="url(#glass)" opacity=".9"/>
+        </g>
+        <g stroke="#fff6d8" stroke-width="3" stroke-linecap="round">
+          <path d="M270 276 v-16"/><path d="M256 282 l-10 -10"/><path d="M284 280 l10 -10"/>
+        </g>
+        <g class="snow" fill="#fff" opacity=".85">
+          <circle cx="40" cy="-20" r="2.5" style="animation-duration:9s"/><circle cx="120" cy="-60" r="2" style="animation-duration:12s;animation-delay:2s"/>
+          <circle cx="200" cy="-10" r="3" style="animation-duration:10s;animation-delay:4s"/><circle cx="300" cy="-40" r="2" style="animation-duration:11s;animation-delay:1s"/>
+          <circle cx="380" cy="-30" r="2.6" style="animation-duration:8s;animation-delay:3s"/><circle cx="470" cy="-50" r="2" style="animation-duration:13s;animation-delay:5s"/>
+          <circle cx="530" cy="-15" r="3" style="animation-duration:10s;animation-delay:6s"/><circle cx="90" cy="-80" r="2" style="animation-duration:14s;animation-delay:7s"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sh"><span>開催概要</span><h2>イベントの詳細</h2></div>
+    <div class="facts">
+      <div class="fact"><div class="k">開催日</div><div class="v">1/16<em>（土）</em></div><p>17:30〜20:00</p></div>
+      <div class="fact"><div class="k">対象年齢</div><div class="v">20〜<em>39</em>歳</div><p>受付で身分証による年齢確認</p></div>
+      <div class="fact"><div class="k">募集人数</div><div class="v">男女各<em>70</em>名</div><p>程度・定員に達し次第締切</p></div>
+      <div class="fact"><div class="k">飲食</div><div class="v"><em>飲み放題</em></div><p>アルコール付き＋キッチンカー</p></div>
+    </div>
+    <table class="info">
+      <tr><th>イベント名</th><td>ののいち冬の町コン</td></tr>
+      <tr><th>日時</th><td>2027年1月16日（土）17:30〜20:00<br>受付開始 17:00</td></tr>
+      <tr><th>会場</th><td>野々市市交遊舎（石川県野々市市）<br><a href="https://www.city.nonoichi.lg.jp/soshiki/31/202.html" target="_blank" rel="noopener">会場の所在地・アクセス（野々市市公式サイト）</a></td></tr>
+      <tr><th>参加資格</th><td>20歳〜39歳の方（2027年1月16日時点）<br>既婚の方、現在交際相手がいる方はご参加いただけません</td></tr>
+      <tr><th>募集人数</th><td>男女各70名程度（できる限り男女同数で受付）<br>定員に達し次第締切・事前予約制</td></tr>
+      <tr><th>参加費</th><td id="feeCell">決定次第このページでお知らせします</td></tr>
+      <tr><th>飲食</th><td>アルコール付き飲み放題<br>キッチンカーが出店します</td></tr>
+      <tr><th>司会</th><td>フリーアナウンサー 福島彩乃</td></tr>
+      <tr><th>持ち物</th><td>年齢確認ができる身分証（運転免許証・マイナンバーカードなど）</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sh"><span>3つのポイント</span><h2>初対面でも、自然に話せる。</h2></div>
+    <div class="points">
+      <div class="pt"><h3>1対1で、全員と話せる</h3><p>番号順にペアを組み、約1分ずつ自己紹介。席を移動しながら、参加者全員と話すきっかけがあります。</p></div>
+      <div class="pt"><h3>グループ対抗ゲーム</h3><p>司会が出す問題に、チームで相談して回答。協力するうちに、自然と会話が生まれます。</p></div>
+      <div class="pt"><h3>飲み放題とキッチンカー</h3><p>アルコール付きの飲み放題に、立ったままでも食べやすいキッチンカーのメニュー。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sh"><span>当日の流れ</span><h2>プログラム</h2></div>
+    <div class="flow">
+      <div class="step"><time>17:00</time><div><h3>受付</h3><p>身分証で年齢を確認したあと、プロフィールカードの記入、ネームプレートと番号札をお渡しします。</p></div></div>
+      <div class="step"><time>17:30</time><div><h3>開会</h3><p>司会の福島彩乃さんからのご挨拶とイベントの説明。</p></div></div>
+      <div class="step"><time class="dot"></time><div><h3>1対1の自己紹介タイム</h3><p>男女同じ番号同士でスタート。1人約1分を目安に、男性が順番に席を移動して全員と話します。</p></div></div>
+      <div class="step"><time class="dot"></time><div><h3>グループ対抗ゲーム</h3><p>10〜16人ほどのグループで、立ったまま参加できるゲームに挑戦。ポイント制で順位を決めます。</p></div></div>
+      <div class="step"><time class="dot"></time><div><h3>フリー交流・マッチングカード</h3><p>飲食しながら自由に交流。気になる人がいればマッチングカードに記入して提出します。</p></div></div>
+      <div class="step"><time>20:00</time><div><h3>マッチング発表・閉会</h3><p>お互いに選んだ場合のみ成立。誰が誰を選んだかは公表しません。</p></div></div>
+    </div>
+    <p class="note">※ 内容は予定です。参加人数や当日の進行により変更になる場合があります。<br>※ 連絡先の交換はマッチング成立に関係なく、参加者同士で自由に行えます。</p>
+  </div>
+</section>
+
+<section class="alt" id="rules">
+  <div class="wrap" style="max-width:860px">
+    <div class="sh"><span>参加規約</span><h2>安心して楽しむために</h2></div>
+    <details><summary>禁止事項</summary><div class="rb"><ul>
+      <li>しつこい声かけやつきまとい、相手が嫌がる言動や身体接触</li>
+      <li>無理な連絡先交換の要求、暴言・威圧的な態度・嫌がらせ</li>
+      <li>営業・商品販売、宗教・ネットワークビジネス・投資・副業・マルチ商法などへの勧誘（イベント後に、ここで知り合った相手へ勧誘目的で連絡することも含みます）</li>
+      <li>虚偽の情報による申し込み</li>
+      <li>無断撮影・無断録音・個人情報の公開</li>
+    </ul><p>迷惑行為にはスタッフが注意し、改善されない場合や悪質な場合は退場をお願いします。</p></div></details>
+    <details><summary>飲酒について</summary><div class="rb"><ul>
+      <li>飲酒の強要や、他の参加者への無理な勧めは禁止です。</li>
+      <li>泥酔など危険な状態と判断した場合、スタッフの判断でアルコールの提供を止めます。</li>
+      <li>飲酒運転は禁止です。お酒を飲んだあとは、車・バイク・自転車を運転しないでください。</li>
+    </ul></div></details>
+    <details><summary>写真・動画撮影について</summary><div class="rb"><ul>
+      <li>記録のため、運営が写真・動画を撮影する場合があります。顔がはっきり分からない構図を基本とし、顔が分かる写真を広報やSNSに使う場合は、ご本人の許可をいただきます。</li>
+      <li>参加者同士で撮影するときは、必ず相手の許可を得てください。SNSに投稿する場合も、写っている全員の許可が必要です。</li>
+    </ul></div></details>
+    <details><summary>キャンセル規定</summary><div class="rb"><ul>
+      <li>当日キャンセル：参加費の100％</li>
+      <li>無断欠席：参加費の100％</li>
+    </ul><p>それ以前のキャンセル料とお支払い方法は、決定次第お知らせします。</p></div></details>
+    <details><summary>途中退場について</summary><div class="rb"><p>途中退場は自由です。退場する際は、受付またはスタッフに一声おかけください。</p></div></details>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="sh"><span>よくある質問</span><h2>Q&amp;A</h2></div>
+    <details><summary>ひとりで参加しても大丈夫ですか？</summary><p>はい、大丈夫です。1対1の自己紹介タイムで全員と話す機会があるので、ひとりでも自然に会話が始められます。</p></details>
+    <details><summary>友だちと一緒に参加できますか？</summary><p>はい。ただし申し込みはお一人ずつ行い、フォームで一緒に参加する友だちのお名前をご記入ください。イベント中の番号・席・グループは個別に決めるため、友だち同士でも別々に行動していただきます。</p></details>
+    <details><summary>年齢確認はありますか？</summary><p>受付で身分証（運転免許証・マイナンバーカードなど）を確認し、申し込み内容と照合します。お忘れの場合はご参加いただけないことがあります。</p></details>
+    <details><summary>車で行ってもいいですか？</summary><p>イベントではアルコールを提供します。お酒を飲む方は、車・バイク・自転車での来場はお控えください。</p></details>
+    <details><summary>マッチングで気になる人がいなかったら？</summary><p>マッチングカードは全員に提出していただきますが、気になる人がいなければ何も書かずに提出して大丈夫です。</p></details>
+    <details><summary>服装の決まりはありますか？</summary><p>決まりはありません。大人カジュアルな雰囲気のイベントです。冬の夜なので、あたたかい服装でお越しください。</p></details>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="wrap">
+    <div class="formbox">
+      <div id="stepInput">
+        <div class="sh" style="margin-bottom:24px"><span>参加申込フォーム</span><h2>参加を申し込む</h2></div>
+        <form id="f" novalidate>
+          <div class="row2">
+            <div class="field" data-f="name"><label for="name">お名前<span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" placeholder="野々市 花子"><div class="err">お名前を入力してください</div></div>
+            <div class="field" data-f="kana"><label for="kana">フリガナ<span class="req">必須</span></label><input type="text" id="kana" name="kana" placeholder="ノノイチ ハナコ"><div class="err">フリガナをカタカナで入力してください</div></div>
+          </div>
+          <div class="field" data-f="gender"><span class="lbl">性別<span class="req">必須</span></span>
+            <div class="choices"><label><input type="radio" name="gender" value="男性">男性</label><label><input type="radio" name="gender" value="女性">女性</label></div>
+            <div class="err">性別を選択してください</div></div>
+          <div class="field" data-f="birth"><label for="birth">生年月日<span class="req">必須</span></label><input type="date" id="birth" name="birth" min="1980-01-01" max="2010-12-31">
+            <div class="hint" id="ageHint">2027年1月16日時点で20〜39歳の方が対象です</div><div class="err">参加対象の年齢（20〜39歳）ではありません</div></div>
+          <div class="row2">
+            <div class="field" data-f="tel"><label for="tel">電話番号<span class="req">必須</span></label><input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="090-1234-5678"><div class="err">正しい電話番号を入力してください</div></div>
+            <div class="field" data-f="email"><label for="email">メールアドレス<span class="req">必須</span></label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="example@mail.com"><div class="err">正しいメールアドレスを入力してください</div></div>
+          </div>
+          <div class="field" data-f="withFriend"><span class="lbl">友だちと一緒に参加しますか<span class="req">必須</span></span>
+            <div class="choices"><label><input type="radio" name="withFriend" value="いいえ" checked>いいえ</label><label><input type="radio" name="withFriend" value="はい">はい</label></div></div>
+          <div class="field" data-f="friend" id="friendWrap" hidden><label for="friend">一緒に参加する友だちのお名前<span class="req">必須</span></label><input type="text" id="friend" name="friend" placeholder="白山 さくら"><div class="hint">友だちの方も、このフォームからご本人で申し込みをお願いします</div><div class="err">友だちのお名前を入力してください</div></div>
+          <div class="field" data-f="source"><label for="source">このイベントを知ったきっかけ<span class="opt">任意</span></label>
+            <select id="source" name="source"><option value="">選択してください</option><option>Instagram</option><option>TikTok</option><option>友人・知人の紹介</option><option>その他</option></select></div>
+          <div class="field" data-f="msg"><label for="msg">主催者への連絡事項<span class="opt">任意</span></label><textarea id="msg" name="msg"></textarea></div>
+          <div class="field" data-f="checks"><span class="lbl">参加条件の確認・同意<span class="req">必須</span></span>
+            <div class="checks">
+              <label class="agree"><input type="checkbox" name="c_single">既婚者ではありません</label>
+              <label class="agree"><input type="checkbox" name="c_partner">現在、交際相手はいません</label>
+              <label class="agree"><input type="checkbox" name="c_terms"><span><a href="#rules">参加規約</a>（禁止事項・飲酒・撮影のルール）に同意します</span></label>
+              <label class="agree"><input type="checkbox" name="c_cancel"><span><a href="#rules">キャンセル規定</a>に同意します</span></label>
+              <label class="agree"><input type="checkbox" name="c_privacy">ご入力の個人情報が、イベントの運営と参加者へのご連絡のためにのみ利用されることに同意します</label>
+              <label class="agree"><input type="checkbox" name="c_photo">記録用に運営が写真・動画を撮影する場合があること（顔が分かる写真は本人の許可なく公開しない）を確認しました</label>
+            </div>
+            <div class="err">すべての項目の確認・同意が必要です</div></div>
+          <div class="actions"><button class="btn" type="submit">入力内容を確認する</button></div>
+        </form>
+      </div>
+
+      <div id="stepConfirm" class="confirm" hidden>
+        <div class="sh" style="margin-bottom:24px"><span>確認</span><h2>入力内容のご確認</h2></div>
+        <dl id="confirmList"></dl>
+        <div class="actions"><button class="btn ghost" type="button" id="back">修正する</button><button class="btn" type="button" id="send">この内容で申し込む</button></div>
+        <p class="status" id="status" hidden></p>
+      </div>
+
+      <div id="stepDone" class="done" hidden>
+        <h3>お申込みありがとうございます</h3>
+        <p>申し込みを受け付けました。<br>ご登録のメールアドレスへ、予約確認のご連絡をお送りします。<br>当日は身分証をお忘れなくお持ちください。</p>
+        <p id="demoNote" class="hint" hidden>（プレビュー表示のため、この申込は送信されていません）</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>ののいち冬の町コン ／ 2027年1月16日（土）野々市市交遊舎</p>
+    <p>主催：<span id="orgName">○○実行委員会</span></p>
+  </div>
+</footer>
+
+<div class="fixcta" id="fixcta"><a class="btn" href="#apply">参加を申し込む</a></div>
+
+<script>
+{
+  // ===== 設定 =====
+  const CONFIG = {
+    // 申込データの送信先（Google Apps Script のウェブアプリURLなど）。空のままならプレビュー動作になります。
+    endpoint: "",
+    // 参加費（例: "男性 5,000円 ／ 女性 2,000円"）。空なら「決定次第お知らせ」と表示。
+    fee: "",
+    // 主催者名
+    organizer: "",
+  };
+  const EVENT_DATE = new Date(2027, 0, 16);
+
+  if (CONFIG.fee) document.getElementById('feeCell').textContent = CONFIG.fee;
+  if (CONFIG.organizer) document.getElementById('orgName').textContent = CONFIG.organizer;
+
+  const f = document.getElementById('f');
+  const $ = id => document.getElementById(id);
+  const friendWrap = $('friendWrap');
+  f.addEventListener('change', e => {
+    if (e.target.name === 'withFriend') friendWrap.hidden = e.target.value !== 'はい';
+    if (e.target.id === 'birth' && e.target.value) $('ageHint').textContent = `開催日時点で ${ageAt(e.target.value)}歳（対象は20〜39歳）`;
+  });
+
+  const ageAt = s => {
+    const [y, m, d] = s.split('-').map(Number);
+    let a = EVENT_DATE.getFullYear() - y;
+    if (EVENT_DATE.getMonth() + 1 < m || (EVENT_DATE.getMonth() + 1 === m && EVENT_DATE.getDate() < d)) a--;
+    return a;
+  };
+
+  const read = () => {
+    const fd = new FormData(f);
+    const o = {};
+    for (const [k, v] of fd.entries()) o[k] = typeof v === 'string' ? v.trim() : v;
+    return o;
+  };
+
+  const CHECKS = ['c_single','c_partner','c_terms','c_cancel','c_privacy','c_photo'];
+  const rules = {
+    name: v => v.name,
+    kana: v => /^[ァ-ヶー\s　]+$/.test(v.kana || ''),
+    gender: v => v.gender,
+    birth: v => v.birth && ageAt(v.birth) >= 20 && ageAt(v.birth) <= 39,
+    tel: v => /^[0-9\-]{10,13}$/.test(normTel(v.tel || '')),
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email || ''),
+    friend: v => v.withFriend !== 'はい' || v.friend,
+    checks: v => CHECKS.every(k => v[k]),
+  };
+  const normTel = t => t.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 65248)).replace(/[ー－‐]/g, '-');
+
+  const labels = [['name','お名前'],['kana','フリガナ'],['gender','性別'],['birth','生年月日'],['tel','電話番号'],['email','メールアドレス'],['withFriend','友だちと参加'],['friend','友だちのお名前'],['source','知ったきっかけ'],['msg','連絡事項']];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let data = null;
+
+  const show = id => {
+    for (const s of ['stepInput','stepConfirm','stepDone']) $(s).hidden = s !== id;
+    $('apply').scrollIntoView({block:'start'});
+  };
+
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = read();
+    let first = null;
+    for (const [k, fn] of Object.entries(rules)) {
+      const el = f.querySelector(`[data-f="${k}"]`);
+      const ok = !!fn(v);
+      el.classList.toggle('bad', !ok);
+      if (!ok && !first) first = el;
+    }
+    if (first) { first.scrollIntoView({block:'center'}); return; }
+    if (v.withFriend !== 'はい') delete v.friend;
+    v.tel = normTel(v.tel);
+    for (const k of CHECKS) v[k] = '同意';
+    v.birth_age = ageAt(v.birth);
+    data = v;
+    $('confirmList').innerHTML = labels.filter(([k]) => v[k]).map(([k, l]) =>
+      `<dt>${l}</dt><dd>${esc(k === 'birth' ? v.birth.replace(/-/g,'/') + `（当日 ${v.birth_age}歳）` : v[k])}</dd>`).join('');
+    $('status').hidden = true;
+    show('stepConfirm');
+  });
+
+  $('back').addEventListener('click', () => show('stepInput'));
+
+  $('send').addEventListener('click', async () => {
+    const btn = $('send');
+    btn.disabled = true; btn.textContent = '送信中…';
+    try {
+      const payload = { ...data, submitted_at: new Date().toLocaleString('ja-JP') };
+      if (CONFIG.endpoint) {
+        await fetch(CONFIG.endpoint, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload) });
+      } else {
+        $('demoNote').hidden = false;
+      }
+      f.reset(); friendWrap.hidden = true;
+      show('stepDone');
+    } catch (err) {
+      $('status').textContent = '送信できませんでした。通信環境をご確認のうえ、もう一度お試しください。';
+      $('status').hidden = false;
+    } finally {
+      btn.disabled = false; btn.textContent = 'この内容で申し込む';
+    }
+  });
+
+  // スマホ用の追従ボタン（フォーム表示中は隠す）
+  const fix = $('fixcta');
+  const io = new IntersectionObserver(es => {
+    for (const en of es) { if (en.target.id === 'top') fix.dataset.hero = en.isIntersecting ? 1 : 0; else fix.dataset.form = en.isIntersecting ? 1 : 0; }
+    fix.classList.toggle('on', fix.dataset.hero === '0' && fix.dataset.form !== '1');
+  });
+  io.observe($('top')); io.observe($('apply'));
+}
+</script>
+</body>
+</html>
