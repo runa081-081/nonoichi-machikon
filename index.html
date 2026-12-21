@@ -33,17 +33,18 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;h
 /* hero */
 .hero{background:var(--deep);position:relative}
 .kv{position:relative;overflow:hidden}
-.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;height:clamp(460px,62vw,640px)}
+.collage{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr) minmax(0,.8fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;height:clamp(480px,56vw,680px)}
 .collage img{width:100%;height:100%;object-fit:cover;display:block}
 .collage img:nth-child(1){grid-row:span 2}
-@media(max-width:720px){.collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));height:min(150vw,640px)}.collage img:nth-child(1){grid-row:auto;grid-column:span 2}.collage img:nth-child(n+6){display:none}}
-@media(min-width:721px){.collage img:nth-child(n+6){display:none}}
+.collage img:nth-child(4){grid-column:3;grid-row:1/span 2}
+@media(max-width:720px){.collage{display:block;height:min(160vw,720px)}.collage img:nth-child(n+2){display:none}.collage img:nth-child(1){object-position:50% 40%}}
 .kv::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(8,27,34,.78) 0%,rgba(8,27,34,.5) 45%,rgba(8,27,34,.15) 80%),linear-gradient(180deg,rgba(8,27,34,0) 60%,rgba(8,27,34,.9) 100%)}
 .kvtext{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px;color:#fff}
 .tag{display:inline-block;background:rgba(8,27,34,.6);color:var(--aqua);border:1px solid rgba(95,224,212,.6);padding:4px 14px;border-radius:999px;font-size:14px;font-weight:700}
 .hero h1{font-size:clamp(40px,8vw,84px);font-weight:800;margin:14px 0 12px;letter-spacing:.04em;line-height:1.15;text-shadow:0 4px 24px rgba(0,0,0,.6)}
 .hero h1 b{color:var(--aqua);font-weight:800}
 .kvtext p{margin:0;font-size:clamp(15px,2vw,19px);font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+@media(max-width:720px){.kv::after{background:linear-gradient(180deg,rgba(8,27,34,0) 35%,rgba(8,27,34,.55) 60%,rgba(8,27,34,.95) 100%)}.kvtext{justify-content:flex-end;padding-bottom:40px}.collage img:nth-child(1){object-position:50% 30%}}
 .kvnote{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11px;color:rgba(255,255,255,.75)}
 .band{background:var(--coral);color:#fff}
 .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding-top:14px;padding-bottom:14px}
@@ -56,7 +57,7 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;h
 
 /* gallery */
 .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.gal img{flex:none;height:220px;width:auto;border-radius:14px;scroll-snap-align:start;display:block}
+.gal img{flex:none;height:clamp(220px,30vw,320px);width:auto;border-radius:14px;scroll-snap-align:start;display:block}
 .galnote{font-size:12px;color:var(--sub);margin-top:8px}
 
 /* sections */
@@ -171,11 +172,10 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
 <div class="hero" id="top">
   <div class="kv">
     <div class="collage">
-      <img src="img/p2.jpg" alt="乾杯する男女" fetchpriority="high">
-      <img src="img/p1.jpg" alt="笑顔で話す男女のグループ">
-      <img src="img/p7.jpg" alt="グラスを合わせる参加者">
-      <img src="img/p6.jpg" alt="会話を楽しむ男女">
-      <img src="img/p4.jpg" alt="立ったまま交流する男女">
+      <img src="img/toast-v1.jpg" alt="フードトラックの前でジョッキを合わせて乾杯する男女" fetchpriority="high">
+      <img src="img/food-toast.jpg" alt="料理が並ぶテーブルで乾杯する男女">
+      <img src="img/kitchencar-crowd.jpg" alt="キッチンカーの並ぶ会場で交流する大勢の参加者">
+      <img src="img/toast-v2.jpg" alt="輪になって乾杯する男女">
     </div>
     <div class="kvtext">
       <span class="tag">20〜39歳限定 ／ 男女各70名程度</span>
@@ -232,13 +232,12 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
 
 <section>
   <div class="wrap">
-    <div class="sh"><span>イベントの雰囲気</span><h2>乾杯から、会話がはじまる。</h2></div>
+    <div class="sh"><span>イベントの雰囲気</span><h2>キッチンカーと乾杯で、会話がはじまる。</h2></div>
     <div class="gal" tabindex="0" aria-label="イベントのイメージ写真">
-      <img src="img/p3.jpg" alt="グラスを合わせて乾杯" loading="lazy">
-      <img src="img/p5.jpg" alt="笑顔で乾杯する男女" loading="lazy">
-      <img src="img/p8.jpg" alt="会場で談笑する参加者" loading="lazy">
-      <img src="img/p1.jpg" alt="テーブルを囲んで乾杯" loading="lazy">
-      <img src="img/p6.jpg" alt="会話を楽しむ男女" loading="lazy">
+      <img src="img/kitchencar-crowd.jpg" alt="キッチンカーの並ぶ会場で交流する大勢の参加者" loading="lazy">
+      <img src="img/food-toast.jpg" alt="料理が並ぶテーブルで乾杯する男女" loading="lazy">
+      <img src="img/toast-v2.jpg" alt="輪になって乾杯する男女" loading="lazy">
+      <img src="img/toast-v1.jpg" alt="フードトラックの前で乾杯する男女" loading="lazy">
     </div>
     <p class="galnote">※写真はイメージです</p>
   </div>
