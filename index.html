@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ののいち冬のまちコン</title>
-<meta name="claude:search" content="20〜39歳限定のまちコン（街コン）の告知ランディングページ。冬の夜の街と乾杯のイラストを大きく置き、開催概要・参加費・1対1自己紹介やグループゲームなどのプログラム・参加規約・よくある質問を載せ、申込はGoogleフォームへのボタンから行う。深い夜色にアクアとコーラルのアクセント。">
+<meta name="claude:search" content="20〜39歳限定のまちコン（街コン）の告知ランディングページ。乾杯する男女のイメージ写真をコラージュしたトップに大きなタイトル、日付の帯と申込ボタンを置き、開催概要・参加費・プログラム・参加規約・よくある質問を載せる。申込はGoogleフォームへ。深い夜色にコーラルとアクアのアクセント。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
@@ -31,23 +31,33 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;h
 .btn.ghost{background:transparent;border:2px solid var(--sub);box-shadow:none}
 
 /* hero */
-.hero{background:linear-gradient(180deg,var(--deep) 0%,#0f3442 70%,var(--bg) 100%);position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-top:48px;padding-bottom:56px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:28px}.hero svg{order:-1}}
-.tag{display:inline-block;background:rgba(95,224,212,.14);color:var(--aqua);border:1px solid rgba(95,224,212,.4);padding:4px 14px;border-radius:999px;font-size:14px;font-weight:700}
-.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;margin:16px 0 14px;letter-spacing:.02em}
-.hero p.lead{color:var(--sub);font-size:17px;margin:0 0 24px}
-.when{display:grid;gap:10px;margin:0 0 28px}
-.when div{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
-.when dt{font-size:13px;color:var(--sub);width:3.5em;flex:none}
-.when dd{margin:0;font-size:20px;font-weight:700}
-.when dd small{font-size:14px;color:var(--sub);font-weight:400}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero svg{width:100%;height:auto;display:block}
-@keyframes tw{50%{opacity:.25}}
-.star{animation:tw 3s ease-in-out infinite}
-@keyframes fall{to{transform:translateY(420px)}}
-.snow circle{animation:fall linear infinite}
+.hero{background:var(--deep);position:relative}
+.kv{position:relative;overflow:hidden}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;height:clamp(460px,62vw,640px)}
+.collage img{width:100%;height:100%;object-fit:cover;display:block}
+.collage img:nth-child(1){grid-row:span 2}
+@media(max-width:720px){.collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));height:min(150vw,640px)}.collage img:nth-child(1){grid-row:auto;grid-column:span 2}.collage img:nth-child(n+6){display:none}}
+@media(min-width:721px){.collage img:nth-child(n+6){display:none}}
+.kv::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(8,27,34,.78) 0%,rgba(8,27,34,.5) 45%,rgba(8,27,34,.15) 80%),linear-gradient(180deg,rgba(8,27,34,0) 60%,rgba(8,27,34,.9) 100%)}
+.kvtext{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px;color:#fff}
+.tag{display:inline-block;background:rgba(8,27,34,.6);color:var(--aqua);border:1px solid rgba(95,224,212,.6);padding:4px 14px;border-radius:999px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:800;margin:14px 0 12px;letter-spacing:.04em;line-height:1.15;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.hero h1 b{color:var(--aqua);font-weight:800}
+.kvtext p{margin:0;font-size:clamp(15px,2vw,19px);font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.kvnote{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11px;color:rgba(255,255,255,.75)}
+.band{background:var(--coral);color:#fff}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding-top:14px;padding-bottom:14px}
+.band .d{font-family:"M PLUS Rounded 1c";font-weight:800;font-size:clamp(30px,6vw,46px);line-height:1}
+.band .d small{font-size:.5em;margin-left:6px}
+.band .t{font-weight:700;font-size:15px;line-height:1.5}
+.herocta{padding:24px 0 36px;text-align:center}
+.herocta .btn{min-height:68px;font-size:clamp(18px,4.5vw,22px);padding:0 44px;width:min(100%,520px)}
+.herocta p{color:var(--sub);margin:16px auto 0;max-width:640px;font-size:15px}
+
+/* gallery */
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal img{flex:none;height:220px;width:auto;border-radius:14px;scroll-snap-align:start;display:block}
+.galnote{font-size:12px;color:var(--sub);margin-top:8px}
 
 /* sections */
 section{padding:72px 0}
@@ -153,96 +163,36 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
       <a href="#flow">当日の流れ</a>
       <a href="#rules">参加規約</a>
       <a href="#faq">よくある質問</a>
-      <a class="btn sm" href="#apply">申し込む</a>
+      <a class="btn sm" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">申し込む</a>
     </nav>
   </div>
 </header>
 
 <div class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <span class="tag">20〜39歳限定 ／ 男女各70名程度</span>
-      <h1>冬の夜、<br>野々市で出会う。</h1>
-      <p class="lead">地元・野々市で開催する、20代・30代のための大人カジュアルなまちコン。<br>1対1の自己紹介、グループゲーム、飲み放題とキッチンカー。初対面でも自然に話せる3時間です。</p>
-      <dl class="when">
-        <div><dt>日時</dt><dd>2027年1月16日（土）17:00〜20:00 <small>受付 16:00〜</small></dd></div>
-        <div><dt>会場</dt><dd>野々市市交遊舎 <small>石川県野々市市</small></dd></div>
-      </dl>
-      <div class="ctas">
-        <a class="btn" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">参加を申し込む</a>
-        <a class="btn ghost" href="#about">開催概要を見る</a>
-      </div>
+  <div class="kv">
+    <div class="collage">
+      <img src="img/p2.jpg" alt="乾杯する男女" fetchpriority="high">
+      <img src="img/p1.jpg" alt="笑顔で話す男女のグループ">
+      <img src="img/p7.jpg" alt="グラスを合わせる参加者">
+      <img src="img/p6.jpg" alt="会話を楽しむ男女">
+      <img src="img/p4.jpg" alt="立ったまま交流する男女">
     </div>
-
-    <svg viewBox="0 0 560 440" role="img" aria-label="雪の降る冬の夜の街並みと、灯りのともる会場で乾杯するグラス">
-      <defs>
-        <radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
-        <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#bff3ee" stop-opacity=".6"/></linearGradient>
-        <linearGradient id="drink" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffb3c3"/><stop offset="1" stop-color="#ff6f8e"/></linearGradient>
-        <linearGradient id="drink2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a6fff6"/><stop offset="1" stop-color="#2fc4b6"/></linearGradient>
-        <clipPath id="frame"><rect x="0" y="0" width="560" height="440" rx="28"/></clipPath>
-      </defs>
-      <g clip-path="url(#frame)">
-        <rect width="560" height="440" fill="#0a2029"/>
-        <circle cx="440" cy="86" r="90" fill="url(#moon)" opacity=".35"/>
-        <circle cx="440" cy="86" r="30" fill="#fff6d8"/>
-        <g fill="#fff">
-          <circle class="star" cx="60" cy="50" r="1.6"/><circle class="star" cx="150" cy="90" r="1.2" style="animation-delay:1s"/>
-          <circle class="star" cx="250" cy="40" r="1.8" style="animation-delay:2s"/><circle class="star" cx="330" cy="110" r="1.2"/>
-          <circle class="star" cx="520" cy="170" r="1.4" style="animation-delay:1.5s"/><circle class="star" cx="100" cy="150" r="1"/>
-        </g>
-        <!-- far skyline -->
-        <path d="M0 260 h40 v-40 h30 v-30 h36 v50 h28 v-70 h40 v90 h24 v-50 h44 v60 h30 v-90 h18 v-16 h14 v16 h18 v110 h34 v-60 h40 v40 h30 v-80 h46 v100 h30 v-40 h58 V440 H0Z" fill="#133a48"/>
-        <g fill="#ffd98a" opacity=".75">
-          <rect x="82" y="205" width="6" height="8"/><rect x="94" y="205" width="6" height="8"/><rect x="146" y="180" width="6" height="8"/><rect x="158" y="196" width="6" height="8"/>
-          <rect x="272" y="172" width="6" height="8"/><rect x="284" y="188" width="6" height="8"/><rect x="272" y="204" width="6" height="8"/>
-          <rect x="418" y="196" width="6" height="8"/><rect x="430" y="212" width="6" height="8"/><rect x="430" y="180" width="6" height="8"/>
-        </g>
-        <!-- venue building with warm windows -->
-        <g>
-          <rect x="120" y="250" width="320" height="140" rx="6" fill="#1b4b5b"/>
-          <path d="M108 254 L280 206 L452 254Z" fill="#1f5666"/>
-          <g fill="#ffcf7a">
-            <rect x="146" y="278" width="44" height="54" rx="4"/><rect x="210" y="278" width="44" height="54" rx="4"/>
-            <rect x="306" y="278" width="44" height="54" rx="4"/><rect x="370" y="278" width="44" height="54" rx="4"/>
-          </g>
-          <g fill="#7a4a2a" opacity=".55">
-            <circle cx="160" cy="320" r="7"/><circle cx="176" cy="318" r="7"/><circle cx="230" cy="320" r="7"/>
-            <circle cx="320" cy="318" r="7"/><circle cx="338" cy="320" r="7"/><circle cx="392" cy="320" r="7"/>
-          </g>
-          <rect x="262" y="300" width="36" height="90" rx="4" fill="#ffcf7a"/>
-        </g>
-        <!-- string lights -->
-        <path d="M20 236 Q140 280 280 226 Q420 280 540 236" fill="none" stroke="#2a5a69" stroke-width="2"/>
-        <g>
-          <circle cx="60" cy="249" r="5" fill="#ff6f8e"/><circle cx="110" cy="258" r="5" fill="#5fe0d4"/><circle cx="160" cy="258" r="5" fill="#ffd98a"/>
-          <circle cx="210" cy="250" r="5" fill="#ff6f8e"/><circle cx="250" cy="236" r="5" fill="#5fe0d4"/><circle cx="310" cy="236" r="5" fill="#ffd98a"/>
-          <circle cx="350" cy="250" r="5" fill="#ff6f8e"/><circle cx="400" cy="258" r="5" fill="#5fe0d4"/><circle cx="450" cy="258" r="5" fill="#ffd98a"/><circle cx="500" cy="249" r="5" fill="#ff6f8e"/>
-        </g>
-        <!-- snowy ground -->
-        <path d="M0 388 Q140 370 280 384 T560 380 V440 H0Z" fill="#e8f6f8"/>
-        <!-- glasses toasting -->
-        <g transform="translate(190 300) rotate(-12)">
-          <path d="M0 0 h56 l-8 74 h-40Z" fill="url(#glass)"/>
-          <path d="M4 22 h48 l-5 48 h-38Z" fill="url(#drink)"/>
-          <rect x="8" y="74" width="40" height="34" rx="3" fill="url(#glass)" opacity=".9"/>
-        </g>
-        <g transform="translate(300 290) rotate(12)">
-          <path d="M0 0 h56 l-8 74 h-40Z" fill="url(#glass)"/>
-          <path d="M4 22 h48 l-5 48 h-38Z" fill="url(#drink2)"/>
-          <rect x="8" y="74" width="40" height="34" rx="3" fill="url(#glass)" opacity=".9"/>
-        </g>
-        <g stroke="#fff6d8" stroke-width="3" stroke-linecap="round">
-          <path d="M270 276 v-16"/><path d="M256 282 l-10 -10"/><path d="M284 280 l10 -10"/>
-        </g>
-        <g class="snow" fill="#fff" opacity=".85">
-          <circle cx="40" cy="-20" r="2.5" style="animation-duration:9s"/><circle cx="120" cy="-60" r="2" style="animation-duration:12s;animation-delay:2s"/>
-          <circle cx="200" cy="-10" r="3" style="animation-duration:10s;animation-delay:4s"/><circle cx="300" cy="-40" r="2" style="animation-duration:11s;animation-delay:1s"/>
-          <circle cx="380" cy="-30" r="2.6" style="animation-duration:8s;animation-delay:3s"/><circle cx="470" cy="-50" r="2" style="animation-duration:13s;animation-delay:5s"/>
-          <circle cx="530" cy="-15" r="3" style="animation-duration:10s;animation-delay:6s"/><circle cx="90" cy="-80" r="2" style="animation-duration:14s;animation-delay:7s"/>
-        </g>
-      </g>
-    </svg>
+    <div class="kvtext">
+      <span class="tag">20〜39歳限定 ／ 男女各70名程度</span>
+      <h1>冬の夜、<br><b>野々市</b>で出会う。</h1>
+      <p>1対1の自己紹介も、ゲームも、飲み放題も。<br>大人カジュアルなまちコン。</p>
+    </div>
+    <span class="kvnote">※写真はイメージです</span>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <span class="d">2027.1.16<small>SAT</small></span>
+      <span class="t">17:00〜20:00（16:00受付開始）<br>＠野々市市交遊舎</span>
+    </div>
+  </div>
+  <div class="wrap herocta">
+    <a class="btn" href="https://forms.gle/9TrhTCyyWrPprsF29" target="_blank" rel="noopener">お申し込みはこちらから ▶</a>
+    <p>地元・野々市で開催する、20代・30代のための大人カジュアルなまちコン。1対1の自己紹介、グループゲーム、飲み放題とキッチンカー。初対面でも自然に話せる3時間です。</p>
   </div>
 </div>
 
@@ -277,6 +227,20 @@ footer{background:var(--deep);padding:36px 0;color:var(--sub);font-size:13px;tex
       <div class="pt"><h3>グループ対抗ゲーム</h3><p>司会が出す問題に、チームで相談して回答。協力するうちに、自然と会話が生まれます。</p></div>
       <div class="pt"><h3>飲み放題とキッチンカー</h3><p>アルコール付きの飲み放題に、立ったままでも食べやすいキッチンカーのメニュー。</p></div>
     </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><span>イベントの雰囲気</span><h2>乾杯から、会話がはじまる。</h2></div>
+    <div class="gal" tabindex="0" aria-label="イベントのイメージ写真">
+      <img src="img/p3.jpg" alt="グラスを合わせて乾杯" loading="lazy">
+      <img src="img/p5.jpg" alt="笑顔で乾杯する男女" loading="lazy">
+      <img src="img/p8.jpg" alt="会場で談笑する参加者" loading="lazy">
+      <img src="img/p1.jpg" alt="テーブルを囲んで乾杯" loading="lazy">
+      <img src="img/p6.jpg" alt="会話を楽しむ男女" loading="lazy">
+    </div>
+    <p class="galnote">※写真はイメージです</p>
   </div>
 </section>
 
